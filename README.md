@@ -15,7 +15,7 @@ A web application that fetches and logs Dog's Breeds data using the DogAPI.
 1. **Clone the repository**
 
 ```bash
-   git clone https://github.com/nhapham03/integrating-third-party-apis.git
+   git clone https://github.com/nhapham03/DogAPI.git
 ```
 
 2. **Open the project**
@@ -42,12 +42,12 @@ DogAPI/
 - **HTML5** - Structure and layout
 - **CSS3** - Styling with gradients, flexbox, and animations
 - **JavaScript** - Fetching data from DogAPI
-- **DogAPI** - Free Pokemon data API (https://dogapi.dog/)
+- **DogAPI** - Free Dog data API (https://dogapi.dog/)
 
 ## 👩‍💻 Author
 
 Created with 💖 by Nha Pham. Video Demonstration:
-https://youtu.be/9vn5_MtwiVo
+https://youtu.be/JnAtHaXCU-c
 
 ## 📄 License
 
